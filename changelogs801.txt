@@ -1,0 +1,10 @@
+
+# CHANGE LOG
+## [V8.0.1] - 2025-01-28
+
+## Amélioration / Évolution
+
+- #173550 Divers Modification de la gestion des fichiers changelogs
+- #173492 Divers Ajout de libellés explicites pour les critères d'autorités liées
+- #173459 OPAC [Style itst] Suppression de la charte
+
